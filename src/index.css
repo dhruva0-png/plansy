@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-plansy-pink: #FF4F87;
+  --color-plansy-marigold: #FFB52E;
+  --color-plansy-mint: #4CC9B0;
+  --color-plansy-cream: #FFF1D6;
+  --color-plansy-paper: #FFF9EE;
+  --color-plansy-plum: #49344F;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FFF9EE;
+    color: #49344F;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.retro-shadow {
+  box-shadow: 0 4px 0 #49344F;
+}
+
+.retro-shadow-sm {
+  box-shadow: 0 2.5px 0 #49344F;
+}
+
+.retro-card-shadow {
+  box-shadow: 0 10px 26px -10px rgba(73, 52, 79, 0.16), 0 3px 0 rgba(73, 52, 79, 0.08);
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

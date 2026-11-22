@@ -1,0 +1,6 @@
+{
+  "name": "Plansy",
+  "description": "Playful, mobile-first local activity discovery app for finding and hosting plans near you.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
